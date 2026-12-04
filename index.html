@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seven Day Appraisal — Retired</title>
+  <meta name="description" content="Seven Day Appraisal has retired after over 20 years serving the Santa Clarita and Antelope Valleys." />
+  <style>
+    :root {
+      --navy: #0f1b33;
+      --navy-light: #1c2f54;
+      --gold: #c8a253;
+      --stamp: #b8442a;
+      --bg: #f1f3f6;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6575;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      line-height: 1.65;
+    }
+
+    .card {
+      background: var(--card);
+      max-width: 640px;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(15, 27, 51, 0.12);
+      border: 1px solid rgba(15, 27, 51, 0.08);
+    }
+
+    .hero {
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(15, 27, 51, 0.55) 0%, rgba(15, 27, 51, 0.92) 100%),
+        url("_wsb_keyvisual.jpg") center/cover no-repeat;
+      background-color: var(--navy);
+      padding: 2.5rem 2rem 2rem;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .logo {
+      display: inline-block;
+      max-width: 170px;
+      height: auto;
+      border-radius: 6px;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      color: #dbe4f3;
+      letter-spacing: 0.04em;
+    }
+
+    .content {
+      padding: 2.25rem 2.25rem 2rem;
+      text-align: center;
+    }
+
+    .stamp {
+      display: inline-block;
+      color: var(--stamp);
+      border: 3px double var(--stamp);
+      border-radius: 6px;
+      padding: 0.3rem 1.25rem;
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      transform: rotate(-4deg);
+      margin-bottom: 1.75rem;
+      opacity: 0.9;
+      user-select: none;
+    }
+
+    .content p {
+      font-size: 1.02rem;
+      color: var(--text);
+      margin-bottom: 1.15rem;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .legacy-note {
+      font-size: 0.92rem;
+      color: var(--muted);
+      background: #f8f9fb;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1.25rem;
+      margin: 1.5rem auto;
+      max-width: 500px;
+    }
+
+    .contact {
+      margin-top: 1.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 0.35rem;
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 1px;
+    }
+
+    .contact a:hover {
+      color: var(--navy-light);
+      opacity: 0.85;
+    }
+
+    footer {
+      background: #f8f9fb;
+      border-top: 1px solid var(--border);
+      padding: 0.9rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #8a94a6;
+    }
+
+    @media (max-width: 500px) {
+      .hero {
+        padding: 2rem 1.25rem 1.5rem;
+      }
+
+      .hero h1 {
+        font-size: 1.65rem;
+      }
+
+      .content {
+        padding: 1.75rem 1.25rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <!-- Remove this <img> line if you prefer a cleaner header without the old logo -->
+      <img src="logo2.jpg" alt="Seven Day Real Estate Appraisal" class="logo" />
+      <h1>Seven Day Appraisal</h1>
+      <p class="subtitle">Santa Clarita &amp; Antelope Valleys</p>
+    </header>
+
+    <section class="content">
+      <div class="stamp" aria-label="Retired">Retired</div>
+
+      <p>
+        After more than 20 years appraising residential, land, new construction,
+        and 2&ndash;4 family properties, <strong>Seven Day Appraisal</strong> has
+        officially retired and is no longer accepting new orders.
+      </p>
+
+      <div class="legacy-note">
+        Thank you to all of our clients, lenders, agents, and neighbors across the
+        Santa Clarita and Antelope Valleys for your trust and business over the years.
+      </div>
+
+      <div class="contact">
+        For inquiries regarding past records, please email:<br />
+        <a href="mailto:info@sevendayappraisal.com">info@sevendayappraisal.com</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; Seven Day Appraisal
+    </footer>
+  </main>
+</body>
+</html>
